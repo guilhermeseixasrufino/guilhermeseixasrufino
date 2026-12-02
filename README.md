@@ -6,65 +6,46 @@
 
 <div align="center">
 
-<img src="sources/avatar.png" width="450" alt="Guilherme Seixas' avatar"/>
+<img src="sources/avatar.png" width="220" alt="Guilherme Seixas Rufino's avatar"/>
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=600&height=60&lines=GUILHERME+S.+RUFINO;FULLSTACK+IN+PROGRESS" alt="Guilherme S. Rufino — Fullstack in progress"/>
-
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=600&height=50&lines=GUILHERME+S.+RUFINO;WEB+%C2%B7+AUTOMATION+%C2%B7+DATA" alt="Guilherme S. Rufino — Web, automation and data"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-seixas-508384243/)
-[![GitHub](https://img.shields.io/badge/GitHub-121212?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermeseixasrufino)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermeseixasrufino@gmail.com)
-
-![College](https://img.shields.io/badge/Software_Engineering-4th_semester-2196F3?style=flat-square&logo=googlescholar&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-Web_Development-1e3c72?style=flat-square&logo=googlechrome&logoColor=white)
+[![ConectaServ](https://img.shields.io/badge/ConectaServ-visit_site-1e3c72?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.conectaserv.site/)
 
 </div>
 
-<br><br>
-
 ## <samp>&gt; about me</samp>
 
-<br>
+**Software Engineering** student who enjoys turning manual processes into tools. I work with **web development (HTML, CSS, JavaScript)**, **Python** and the **Power Platform**, building systems and automations that companies use every day.
 
-**Software Engineering** student focused on **web development**. Currently deepening my knowledge of **HTML, CSS and JavaScript**, with a foundation in **Python** and hands-on experience building apps and automations with the **Power Platform** (Power Apps, Power Automate and SharePoint). Creator of **[ConectaServ](https://www.conectaserv.site/)**, a platform that connects service providers to clients — my first published project.
+- 🔧 Currently automating technical documentation: PDF-to-XML conversion, automatic image naming and an AI-powered portal
+- 🌐 Built **[ConectaServ](https://www.conectaserv.site/)**, a platform that connects service providers to clients
+- 📚 Now learning: JavaScript in depth and front-end best practices
+- 💼 Open to remote **analyst / developer** roles
 
-<br>
+## <samp>&gt; projects</samp>
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[ConectaServ](https://www.conectaserv.site/)** | Platform that connects service providers to clients. My first published project. | HTML · CSS · JS |
+| **[Mentoria+](https://github.com/guilhermeseixasrufino/projeto_mentoria_formare_vwco)** | MVP prototype for a mentoring program: sign-up, skill-based matching and a video track. | HTML · CSS |
+| **Work order & maintenance app** | App to manage work orders and maintenance reports for a body shop. | Power Apps · SharePoint |
+| **Dimensional analysis requests** | Digitized the request flow for a quality metrology department. | Power Apps · Power Automate |
+| **[Front-end studies](https://github.com/guilhermeseixasrufino/estudos_html_css_javascript)** | HTML, CSS and JavaScript exercises and challenges, from basics to full pages. | HTML · CSS · JS |
 
 ## <samp>&gt; tech stack</samp>
-
-<br>
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark&perline=7" alt="HTML5, CSS3, JavaScript, Python, Git, GitHub and VS Code"/>
-<img src="sources/icon_powerapps.png" width="52" alt="Ícone Powerapps' avatar"/>
-<img src="sources/icon_sharepoint.png" width="48" alt="Ícone Sharepoint' avatar"/>
-
-</div>
-
-<br>
-
-## <samp>&gt; github stats</samp>
-
-<br>
-
-<div align="center">
-
-<img height="180" src="https://streak-stats.demolab.com?user=guilhermeseixasrufino&hide_border=true&locale=pt_BR&background=00000000&ring=2196F3&fire=00BFFF&currStreakLabel=00BFFF&sideLabels=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=1e3c72" alt="Sequência de contribuições"/>
 
 <br><br>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermeseixasrufino&bg_color=00000000&color=58A6FF&line=2196F3&point=00BFFF&area=true&area_color=2196F3&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=guilhermeseixasrufino&style=for-the-badge&color=2196F3&label=VISITORS" alt="Visitor counter"/>
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 </div>
